@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234619-6D1D-InfinitelyManyBinomialCoefficientsWithDeficiencyOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7c0cb8a9e5eaa9ed5272c03b780d514906d3997542f08d147482b1368f613b6c",
+      "source": {
+        "revision": "5c49c7392f306d52e31857b152a7e9e84e75c935",
+        "path": "README.md",
+        "sha256": "a35999f219367242e608b632475b07525881d7efb8066fd5851bdee3a8c45345",
+        "authors": [
+          "P. Erdős",
+          "C. B. Lacampagne",
+          "J. L. Selfridge"
+        ],
+        "locator": "Printed page 3, problem 86:18, final question asking whether infinitely many binomial coefficients have deficiency one. The definition appears in Acta Arithmetica 49 (1988), Section 2, printed page 522, immediately before Remark 11.",
+        "prior_credit": "P. Erdős, C. B. Lacampagne and J. L. Selfridge posed the question at the 1986 problem session and gave the definition in their 1988 paper.\nP. Erdős、C. B. Lacampagne 和 J. L. Selfridge 在 1986 年会议的问题讨论会上提出此问，并在 1988 年发表的论文中给出了亏数的定义。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many distinct index pairs $(n,k)$ for which the binomial coefficient $\\binom{n}{k}$ has defined deficiency and $d(n,k)=1$?",
+          "title": "Are there infinitely many binomial coefficients of deficiency one? (Erdős Problem 1093, part one)",
+          "value": "This asks whether exactly one term with only small prime factors occurs in the numerator for infinitely many index pairs whose binomial coefficient has no small prime factors."
+        },
+        "zh": {
+          "statement": "使二项式系数 $\\binom{n}{k}$ 的亏数有定义且 $d(n,k)=1$ 的不同索引对 $(n,k)$ 是否有无穷多个？",
+          "title": "亏数恰好为一的二项式系数是否有无穷多个？（埃尔德什问题 1093，第一问）",
+          "value": "这个问题考察是否有无穷多组索引，使二项式系数没有小素因子，而分子连乘项中恰有一项的素因子全是小素数。"
+        }
+      }
+    }
+  }
 }
